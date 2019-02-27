@@ -29,4 +29,4 @@ According to Harmon (<tt>Paul Harmon.Objects In Action: Commercial Applications 
 **o2xdl** facilitates the transformations of XML data structures, enabling reuse and generation of common application components.
 
 UML design integration and embedded documentation make **o2xdl** well suited for industrial strength software production.
- to the o2xdlCORE wiki!
+
